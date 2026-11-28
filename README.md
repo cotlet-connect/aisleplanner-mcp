@@ -115,6 +115,84 @@ python3 aisleplanner_agent.py tools     # list Cotlet.dev tools
 python3 aisleplanner_agent.py serve     # start the stdio MCP server (same as no argument)
 ```
 
+## What you can ask your AI to do in Aisle Planner
+
+These are real jobs Aisle Planner users asked about. Cotlet lets ChatGPT, Claude or any MCP client do them in your own signed-in Aisle Planner account.
+
+### Leads and proposals
+
+#### Can AI list the leads nobody answered yet in Aisle Planner and draft a first reply for each?
+
+Yes. Aisle Planner has a Sales workflow that keeps you on task, and its Zapier integration can react to a new lead. With Cotlet, ChatGPT or Claude reads your Leads in your signed-in account, lists the ones with no reply and drafts an answer for each. Nothing is sent until you say yes.
+
+Ask your agent: "List every Aisle Planner lead from the last 30 days with no reply from me, with the date, event type and source, and draft a first answer for each."
+
+As an API endpoint: Yes. Do the check once with your agent in Cotlet and save it as an endpoint, then call it every morning from n8n, Make, Zapier or a script.
+
+#### Can AI find proposals and contracts not signed yet in Aisle Planner and draft a reminder for each client?
+
+Yes. With Cotlet, ChatGPT or Claude opens the proposals and contracts of your projects in your signed-in Aisle Planner account, lists the ones not signed with the client, the event date and the days waiting, and drafts a reminder for each. Nothing is sent until you say yes.
+
+Ask your agent: "List Aisle Planner proposals and contracts sent in the last 21 days that are not signed, with client, event date and days waiting, and draft a reminder for each."
+
+As an API endpoint: Yes. Save the unsigned list as an endpoint in Cotlet and call it every Monday from n8n, Make or Zapier.
+
+#### Can ChatGPT or Claude prepare Aisle Planner proposals and invoices for me to send?
+
+Partly. With Cotlet, your agent can fill in a proposal or an invoice in your signed-in Aisle Planner account and show it to you. Sending reaches your client, so it waits for your yes, and payments stay blocked. Nothing is sent until you say yes.
+
+Ask your agent: "Prepare an Aisle Planner proposal for this couple from my template and show it to me. Do not send it."
+
+### Invoices and payments
+
+#### Can AI show me the payments due this month in Aisle Planner and remind clients who are late?
+
+Yes. With Cotlet, ChatGPT or Claude reads the invoices in your signed-in Aisle Planner account, lists payment due dates for the next 30 days and the overdue ones per client, and drafts a friendly reminder for each late one. Nothing is sent until you say yes.
+
+Ask your agent: "Show Aisle Planner invoices due in the next 30 days and the overdue ones, per client, and draft a friendly reminder for each overdue one."
+
+As an API endpoint: Yes. Save the overdue invoice list as an endpoint in Cotlet and call it every Monday from n8n, Make or Zapier.
+
+#### Can AI put together my Aisle Planner payments report for my bookkeeper?
+
+Yes. Aisle Planner Pro downloads monthly and annual payment reports as .xlsx files, one for online payments and one for payments entered by hand. With Cotlet, your agent reads both for last month and gives you one table by client with the invoice number. Nothing changes in Aisle Planner.
+
+Ask your agent: "Give me the online and manual payments received last month in Aisle Planner by client with the invoice number, ready to paste into my accounting sheet."
+
+As an API endpoint: Yes. Save the monthly payments table as an endpoint in Cotlet and call it on the first of each month from n8n, Make, Zapier or a script.
+
+#### Can AI compare my Aisle Planner budget with vendor invoices and show what is unpaid or over budget?
+
+Yes. Aisle Planner tracks vendor invoices next to the Budget Manager. With Cotlet, your agent reads the budget, the vendor contracts and the invoices of one wedding in your signed-in account, lists vendors with an unpaid or missing invoice and gives the total over budget. Nothing changes.
+
+Ask your agent: "For the Aisle Planner wedding on 12 September compare the budget with vendor contracts and invoices, list vendors with an unpaid or missing invoice and the total over budget."
+
+As an API endpoint: Yes. Save the budget check as an endpoint in Cotlet and call it from n8n, Make or a script before each wedding.
+
+### Checklists and questionnaires
+
+#### Can AI compare my default checklist with a wedding in Aisle Planner and suggest tasks to add or remove?
+
+Yes. Aisle Planner keeps checklist templates and project tasks. With Cotlet, ChatGPT or Claude reads your default template and the project of one wedding in your signed-in account, then lists tasks to add or remove for that couple. It changes nothing until you say yes.
+
+Ask your agent: "Compare my default Aisle Planner checklist template with the wedding on 12 September and list tasks to add or remove for a cultural ceremony and the venue rules. Change nothing."
+
+#### Can AI list the questionnaires couples have not filled in Aisle Planner and remind them?
+
+Yes. With Cotlet, ChatGPT or Claude opens the questionnaires you sent from your signed-in Aisle Planner account, lists weddings in the next 60 days where one is not completed and who still owes an answer, and drafts a reminder for each. Nothing is sent until you say yes.
+
+Ask your agent: "List Aisle Planner weddings in the next 60 days where a questionnaire was sent and is not completed, who still owes an answer, and draft a reminder for each."
+
+As an API endpoint: Yes. Save the open questionnaire list as an endpoint in Cotlet and call it every Monday from n8n, Make or Zapier.
+
+### Wedding day
+
+#### Can AI check my wedding day timeline in Aisle Planner and give me a one page run sheet?
+
+Yes. With Cotlet, ChatGPT or Claude reads the timeline of the wedding in your signed-in Aisle Planner account and the vendors in your contact library. It flags overlaps, a missing owner or a missing vendor phone number and gives you a one page run sheet. Nothing changes in Aisle Planner.
+
+Ask your agent: "Read the Aisle Planner timeline for Saturday's wedding, flag overlaps, missing owner or missing vendor phone number, then give me a one page run sheet."
+
 ## Questions from Aisle Planner users
 
 **Does Aisle Planner have an API?**
