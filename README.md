@@ -139,7 +139,7 @@ As an API endpoint: Yes. Save the unsigned list as an endpoint in Cotlet and cal
 
 #### Can ChatGPT or Claude prepare Aisle Planner proposals and invoices for me to send?
 
-Partly. With Cotlet, your agent can fill in a proposal or an invoice in your signed-in Aisle Planner account and show it to you. Sending reaches your client, so it waits for your yes, and payments stay blocked. Nothing is sent until you say yes.
+Yes. With Cotlet, your agent fills in a proposal or an invoice in your signed-in Aisle Planner account from your template and sends it to your client. Payments stay blocked. Nothing is sent until you say yes to the action once. After that it sends on its own, within a daily limit.
 
 Ask your agent: "Prepare an Aisle Planner proposal for this couple from my template and show it to me. Do not send it."
 
